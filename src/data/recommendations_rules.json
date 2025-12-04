@@ -1,0 +1,15 @@
+[
+  {
+    "cropType": "Tomate",
+    "rules": [
+      {
+        "condition": "ph < 6.0",
+        "recommendation": "Ajusta el pH del suelo para tomate entre 6.0 y 6.8."
+      },
+      {
+        "condition": "irrigation == 'Goteo'",
+        "recommendation": "El riego por goteo es óptimo para tomate."
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1",
+    "name": "Tomate - Parcela A",
+    "type": "Tomate",
+    "location": "Sector Norte",
+    "plantedDate": "2024-03-15",
+    "status": "healthy",
+    "area": "2.5 ha",
+    "waterLevel": 85,
+    "temperature": 24,
+    "parcels": [
+      {
+        "id": "1",
+        "x": 50,
+        "y": 50,
+        "width": 150,
+        "height": 100,
+        "name": "Parcela A",
+        "cropType": "Tomate",
+        "plantDate": "2024-03-15",
+        "ph": "6.5",
+        "irrigation": "Goteo",
+        "fertilizer": "NPK 15-15-15"
+      }
+    ]
+  }
+]

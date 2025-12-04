@@ -1,0 +1,12 @@
+[
+  {
+    "intent": "saludo",
+    "examples": ["hola", "buenos días", "buenas tardes", "hey"],
+    "responses": ["¡Hola! ¿En qué puedo ayudarte hoy?", "¡Bienvenido! ¿Qué consulta tienes sobre tus cultivos?"]
+  },
+  {
+    "intent": "cultivo_tomate",
+    "examples": ["cómo cuidar tomate", "recomendaciones tomate", "pH tomate"],
+    "responses": ["Para el cultivo de tomate, mantén el pH entre 6.0 y 6.8 y riega constantemente."]
+  }
+]
